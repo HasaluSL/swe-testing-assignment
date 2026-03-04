@@ -35,3 +35,9 @@ def test_clear_after_operation():
     assert result == 0
 
 
+def test_decimal_numbers():
+    assert multiply(2.5,2) == 5
+
+
+def test_clear():
+    assert clear() == 0
